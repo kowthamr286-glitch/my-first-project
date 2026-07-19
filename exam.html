@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Survey Form</title>
+</head>
+
+<body>
+
+  <h1 id="title">Student Survey Form</h1>
+  <p id="description">Please fill out this form to help us improve.</p>
+
+  <form id="survey-form">
+
+    <!-- Name -->
+    <label id="name-label" for="name">Name:</label><br>
+    <input 
+      type="text" 
+      id="name" 
+      name="name" 
+      placeholder="Enter your name" 
+      required><br><br>
+
+    <!-- Email -->
+    <label id="email-label" for="email">Email:</label><br>
+    <input 
+      type="email" 
+      id="email" 
+      name="email" 
+      placeholder="Enter your email" 
+      required><br><br>
+
+    <!-- Number -->
+    <label id="number-label" for="number">Age:</label><br>
+    <input 
+      type="number" 
+      id="number" 
+      name="age" 
+      min="10" 
+      max="100" 
+      placeholder="Enter your age"><br><br>
+
+    <!-- Dropdown -->
+    <label for="dropdown">Select your role:</label><br>
+    <select id="dropdown" name="role">
+      <option value="">Select an option</option>
+      <option value="student">Student</option>
+      <option value="teacher">Teacher</option>
+    </select><br><br>
+
+    <!-- Radio Buttons -->
+    <p>Would you recommend this course?</p>
+    <input type="radio" name="recommend" value="yes"> Yes<br>
+    <input type="radio" name="recommend" value="no"> No<br><br>
+
+    <!-- Checkboxes -->
+    <p>What do you like?</p>
+    <input type="checkbox" value="frontend"> Frontend<br>
+    <input type="checkbox" value="backend"> Backend<br>
+    <input type="checkbox" value="fullstack"> Full Stack<br><br>
+
+    <!-- Textarea -->
+    <p>Additional Comments:</p>
+    <textarea rows="4" cols="30" placeholder="Write your comments here"></textarea><br><br>
+
+    <!-- Submit -->
+    <button id="submit" type="submit">Submit</button>
+
+  </form>
+
+</body>
+</html>
